@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: parquet-columnar-compaction-optimizer
+message: "A Rust columnar Parquet compaction optimizer measuring compaction and sort-clustering effects on size and predicate pushdown."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-06-25"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/parquet-columnar-compaction-optimizer"

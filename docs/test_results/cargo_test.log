@@ -1,0 +1,11 @@
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test generate_has_requested_rows_and_schema ... ok
+test generate_is_deterministic ... ok
+test sort_by_orders_the_column ... ok
+test read_all_round_trips_row_count ... ok
+test unsorted_compaction_cannot_prune ... ok
+test compaction_reduces_files_and_row_groups ... ok
+test sorting_by_predicate_column_prunes_row_groups ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

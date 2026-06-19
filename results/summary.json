@@ -1,0 +1,42 @@
+{
+  "rows": 3000000,
+  "predicate": "electronics",
+  "scenarios": [
+    {
+      "scenario": "ingested_small_files",
+      "files": 120,
+      "total_bytes": 65651808,
+      "row_groups": 480,
+      "rows": 3000000,
+      "scanned_row_groups": 480,
+      "scanned_bytes": 65274288
+    },
+    {
+      "scenario": "compacted_unsorted",
+      "files": 1,
+      "total_bytes": 60319150,
+      "row_groups": 12,
+      "rows": 3000000,
+      "scanned_row_groups": 12,
+      "scanned_bytes": 60297731
+    },
+    {
+      "scenario": "compacted_sorted_lowcard",
+      "files": 1,
+      "total_bytes": 61077876,
+      "row_groups": 12,
+      "rows": 3000000,
+      "scanned_row_groups": 2,
+      "scanned_bytes": 10550377
+    },
+    {
+      "scenario": "compacted_sorted_highcard",
+      "files": 1,
+      "total_bytes": 60319150,
+      "row_groups": 12,
+      "rows": 3000000,
+      "scanned_row_groups": 12,
+      "scanned_bytes": 60297731
+    }
+  ]
+}
